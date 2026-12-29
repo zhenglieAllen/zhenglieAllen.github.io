@@ -1,0 +1,62 @@
+baseURL: "https://zhenglieallen.github.io/"
+title: "Alan's Agent Log"
+theme: PaperMod
+languageCode: zh-cn
+defaultContentLanguage: zh
+enableRobotsTXT: true
+buildDrafts: false
+pagination:
+  pagerSize: 10
+outputs:
+  home: [HTML, RSS, JSON]
+params:
+  env: production
+  description: "AI Agent 工程实录：把 Agent 从 demo 做成可运行、可评测、可恢复的系统。"
+  author: Alan Zheng
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowToc: true
+  TocOpen: false
+  ShowBreadCrumbs: true
+  ShowPostNavLinks: true
+  ShowCodeCopyButtons: true
+  homeInfoParams:
+    Title: "Alan's Agent Log"
+    Content: "AI Agent 工程实录——把 Agent 从 demo 做成可运行、可评测、可恢复的系统。长文带代码、评测数据与失败案例。"
+  socialIcons:
+    - name: github
+      url: "https://github.com/zhenglieAllen"
+    - name: rss
+      url: "/index.xml"
+menu:
+  main:
+    - identifier: posts
+      name: Posts
+      url: /posts/
+      weight: 10
+    - identifier: notes
+      name: Notes
+      url: /notes/
+      weight: 20
+    - identifier: archive
+      name: Archive
+      url: /archives/
+      weight: 30
+    - identifier: search
+      name: Search
+      url: /search/
+      weight: 40
+    - identifier: tags
+      name: Tags
+      url: /tags/
+      weight: 50
+    - identifier: about
+      name: About
+      url: /about/
+      weight: 60
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+  highlight:
+    noClasses: false
